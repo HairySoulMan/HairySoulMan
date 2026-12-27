@@ -1,5 +1,6 @@
 <p align="center">
-  <img width="500" height="500" alt="3dgifmaker32833" src="https://github.com/user-attachments/assets/0231433b-1f08-4cc8-8da2-ee765311fc44" />
+  <img width="300" height="300" alt="3dgifmaker32833" src="https://github.com/user-attachments/assets/930a50f9-0a54-41cf-9024-fef73edd45b0" />
+
 </p>
 <p align="center"><sub><a href="https://rentry.co/hairysoulman">rentry</a>  </p>
 
