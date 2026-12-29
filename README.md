@@ -6,9 +6,8 @@
   <img width="300" height="300" alt="howdeepcanigo" src="https://github.com/user-attachments/assets/930a50f9-0a54-41cf-9024-fef73edd45b0" />
   </p>
 
- <p align="center"> Consider leaving something nice for me on ata !</p>
+ <p align="center"><sub>$\color{#7e725a}{\textsf{ Consider leaving something nice for me on ata !}}$<br/></sub></p>
 
 </p>
 <p align="center"><sub><a href="https://rentry.co/hairysoulman">rentry</a> <a href="https://hairysoulman.atabook.org">ata</a> </p>
-
 
