@@ -9,7 +9,8 @@
  <p align="center"><sub>$\color{#7e725a}{\textsf{ Consider leaving something nice for me on ata !}}$<br/></sub></p>
 
 <p align="center">
-  <img width="321" height="249" alt="grthfzjgukib (1)" src="https://github.com/user-attachments/assets/6f2b2f7f-c40a-4126-9536-7fb368fb144d" />
+<img width="325" height="246" alt="New Drawing86 (1) (1)" src="https://github.com/user-attachments/assets/0d63ae44-eedf-4d6f-a9bd-e18702dcb4e2" />
+
   </p>
 
 </p>
